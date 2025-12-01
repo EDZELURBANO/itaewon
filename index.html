@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Itaewon Creative Lounge Café</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> 
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🍽️ Itaewon Creative Lounge Café</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu & Specials</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <h1>Welcome to Itaewon Creative Lounge Cafe</h1>
+            <p>Experience the finest café in a cozy atmosphere.</p>
+            <button onclick="scrollToSection('menu')">View Menu</button>
+        </div>
+    </section>
+
+    <section id="menu">
+        <h2>Menu & Specials</h2>
+        <div class="menu-filter">
+            <button class="filter-btn active" onclick="filterMenu('all', event)">All</button>
+            <button class="filter-btn" onclick="filterMenu('drinks', event)">Drinks</button>
+            <button class="filter-btn" onclick="filterMenu('ricebowls', event)">Rice Bowls</button>
+            <button class="filter-btn" onclick="filterMenu('sandwich', event)">Sandwich</button>
+            <button class="filter-btn" onclick="filterMenu('specials', event)">Specials</button>
+        </div>
+        <div class="menu-items">
+            <div class="item drinks">
+                <img src="Biscoff Indulgence.PNG" width="200"> 
+                <h3>Biscoff Indulgence</h3>
+                <p>₱185</p>
+            </div>
+            <div class="item drinks">
+                <img src="orange americano.png" width="200">
+                <h3>Orange Americano</h3>
+                <p>₱185</p>
+            </div>
+            <div class="item drinks">
+                <img src="salted butterscotch.jpg" width="200"> 
+                <h3>Salted Butterscotch</h3>
+                <p>₱200</p>
+            </div>
+            <div class="item drinks">
+                <img src="Dirty Matcha.jfif" width="200"> 
+                <h3>Dirty Matcha</h3>
+                <p>₱210</p>
+            </div>
+            <div class="item ricebowls">
+                <img src="Philly Steak Rice.jpg" width="200"> 
+                <h3>Philly Steak Rice</h3>
+                <p>₱220</p>
+            </div>
+            <div class="item ricebowls">
+                <img src="Chao Fan.jpg" width="200"> 
+                <h3>Chao Fan</h3>
+                <p>₱220</p>
+            </div>
+            <div class="item ricebowls">
+                <img src="Pork Salpicao.jpg" width="200">
+                <h3>Pork Salpicao</h3>
+                <p>₱220</p>
+            </div>
+            <div class="item ricebowls">
+                <img src="Bibimbap.jpg" width="200"> 
+                <h3>Beef Bibimbap</h3>
+                <p>₱220</p>
+            </div>
+            <div class="item sandwich">
+                <img src="Ham&Egg Sandwich.jpg" width="200">
+                <h3>Ham & Egg Sandwich</h3>
+                <p>₱170</p>
+            </div>
+            <div class="item sandwich">
+                <img src="Cucumber Avocado Tomato sandwich.jpg" width="200">
+                <h3>Cucumber Avocado Tomato Sandwich</h3>
+                <p>₱170</p>
+            </div>
+            <div class="item sandwich">
+                <img src="Club Sandwich.jpg" width="200">
+                <h3>Club Sandwich</h3>
+                <p>₱170</p>
+            </div>
+            <div class="item sandwich">
+                <img src="Chicken Mayonnaise Sandwich.jpg" width="200">
+                <h3>Chicken Mayonnaise Sandwich</h3>
+                <p>₱170</p>
+            </div>
+            <div class="item specials">
+                <img src="promo.jpg" width="200">
+                <h3>Biscoff Indulgence & Red Velvet</h3>
+                <p>₱300</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us / Chef Profiles</h2>
+        <div class="chef-container">
+            <div class="chef">
+                <img src="cabrera.jpeg" alt="Chef Cabrera"> 
+                <h3>Chef Cabrera</h3>
+                <p>5 Years Work Experience</p>
+                <p>25 Years Old</p>
+            </div>
+            <div class="chef">
+                <img src="urbano.jpeg" alt="Chef Urbano"> 
+                <h3>Chef Urbano</h3>
+                <p>7 Years Work Experience</p>
+                <p>25 Years Old</p>
+            </div>
+            <div class="chef">
+                <img src="tatad.jpeg" alt="Chef Tatad"> 
+                <h3>Chef Tatad</h3>
+                <p>8 Years Work Experience</p>
+                <p>25 Years Old</p>
+            </div>
+            <div class="chef">
+                <img src="" alt="Chef Tatad"> 
+                <h3>Chef Paleyan</h3>
+                <p>4 Years Work Experience</p>
+                <p>25 Years Old</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation">
+        <h2>Make a Reservation</h2>
+        <form id="reservation-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+            <label for="date">Date:</label>
+            <input type="date" id="date" required>
+            <label for="time">Time:</label>
+            <input type="time" id="time" required>
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" min="1" required>
+            <button type="submit">Reserve Now</button>
+        </form>
+    </section>
+
+    <section id="events">
+        <h2>Events & Promotions</h2>
+        <div class="event">
+            <h3>🎶 Live Music Night</h3>
+            <p>Every Friday, 8 PM. Enjoy jazz while dining.</p>
+        </div>
+        <div class="promotion">
+            <h3>🍹 Happy Hour</h3>
+            <p>50% off drinks from 5-7 PM daily.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact & Map</h2>
+        <div class="contact-info">
+            <p><strong>Address:</strong> 4th floor, Olympian Lane Building, Baguio City, Philippines</p>
+            <p><strong>Phone:</strong> (123) 456-7890</p>
+            <p><strong>Email:</strong> info@Itaewoncafe.com</p>
+        </div>
+<iframe src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d3827.203523960994!2d120.59455692388201!3d16.414486780105193!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e6!4m5!1s0x3391a15d8cb0dc9b%3A0xe282b2015f6debba!2sUniversity%20of%20Baguio%2C%20UB%20Bldg.%20D%2C%20Gen.%20Luna%20Road%2C%20Baguio%2C%20Benguet!3m2!1d16.415128!2d120.5974765!4m5!1s0x3391a1678b61fcf9%3A0x455fc66542ce137f!2sOlympian%20Lane%20Building%2C%204th%20Floor%2C%20Olympian%20Lane%20Building%2C%2065-A%20Mabini%20St%2C%20Baguio%2C%202600%20Benguet!3m2!1d16.4138324!2d120.59658619999999!5e0!3m2!1sen!2sph!4v1764084397237!5m2!1sen!2sph" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Itaewon Creative Lounge Cafe. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
